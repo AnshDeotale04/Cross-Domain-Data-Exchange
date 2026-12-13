@@ -1,0 +1,7 @@
+CRS-
+http://localhost:8000/docs
+
+Aegis - http://localhost:8001/docs
+
+Winston- 
+http://localhost:8002/docs
